@@ -1,10 +1,8 @@
 modLoader="javafml"
 loaderVersion="[47,)"
 license="MIT"
-issueTrackerURL=""
-
 [[mods]]
-modId="vistaships"
+modId="vista_vs_compat"
 version="1.0.0"
 displayName="Vista Ships"
-description="A sample mod for Minecraft 1.20.1 using Forge"
+description='A mod for cameras and TVs on ships.'
